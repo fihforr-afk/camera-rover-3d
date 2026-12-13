@@ -64,7 +64,7 @@
   <div id="canvas-container"></div>
 
   <div id="loader">
-    <div class="loader-title">正在加载 3D 模型 (4.2 MB)...</div>
+    <div class="loader-title">正在加载高清 3D 模型 (10.2 MB)...</div>
     <div class="bar-wrap"><div class="bar-fill" id="bar-fill"></div></div>
     <div id="loader-sub">正在下载模型...</div>
   </div>
@@ -182,7 +182,7 @@
     gltfLoader.setDRACOLoader(dracoLoader);
 
     gltfLoader.load(
-      './model.glb',
+      './model.glb?v=2',
       (gltf) => {
         loaderSub.textContent = '解析完成，正在渲染...';
         modelRoot = gltf.scene;
